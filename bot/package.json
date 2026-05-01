@@ -1,0 +1,17 @@
+{
+  "name": "koec-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "telegraf": "^4.16.0",
+    "dotenv": "^16.4.0"
+  }
+}

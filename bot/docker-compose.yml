@@ -1,0 +1,10 @@
+services:
+  koec-bot:
+    build:
+      context: ..
+      dockerfile: bot/Dockerfile
+    container_name: koec-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data

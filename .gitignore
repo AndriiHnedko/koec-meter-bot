@@ -1,0 +1,12 @@
+log.txt
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.idea/
+.claude/
+.worktrees/
+# bot
+bot/node_modules/
+bot/.env
+bot/data/
